@@ -8,6 +8,7 @@ Maintained by Muse (agent) on each submission, alongside the local checkpoints.
 
 | Job ID | Company | Title | Location | Platform | Date applied | Applied by | Status | Posting |
 |---|---|---|---|---|---|---|---|---|
+| 4533894007 | SpaceXSI (xAI) | Software Engineer, Training/Inference (C++) | Palo Alto, CA | Greenhouse | 2026-11-30 | Agent | Submitted | https://job-boards.greenhouse.io/xai/jobs/4533894007 |
 | b7384773-a966-48ef-a92c-b64b6f70fd90 | Mistral AI | Applied AI Engineer, Prototyping | New York, NY | Ashby | 2026-11-30 | Agent | Submitted | https://jobs.ashbyhq.com/mistral.ai/b7384773-a966-48ef-a92c-b64b6f70fd90 |
 | 8696752002 | PathAI | Machine Learning Engineer II (Applied Research & Model Development) | United States (Remote) | Greenhouse | 2026-11-30 | Agent | Submitted | https://www.pathai.com/career/job-post?gh_jid=8696752002 |
 | 3a943706-87b4-4a0f-b1ac-70d1ff3d00e2 | Cerebras Systems | AI Datacenter Infrastructure Engineer | Remote, US | Ashby | 2026-11-28 | Agent (manual batch) | Submitted | https://jobs.ashbyhq.com/cerebras/3a943706-87b4-4a0f-b1ac-70d1ff3d00e2 |
