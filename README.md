@@ -9,6 +9,7 @@ Maintained by Muse (agent) on each submission, alongside the local checkpoints.
 | Job ID | Company | Title | Location | Platform | Date applied | Applied by | Status | Posting |
 |---|---|---|---|---|---|---|---|---|
 | 6270410004 | Carrot Fertility | Software Engineer | United States | Greenhouse | 2026-12-02 | Agent | Submitted | https://job-boards.greenhouse.io/carrotfertility/jobs/6270410004 |
+| jid-5048 | Wabtec | Embedded Software Engineer II | Germantown, MD | SmartRecruiters | 2026-12-02 | Agent | Submitted | https://careers.wabtec.com/job/embedded-software-engineer-ii-in-germantown-md-united-states-jid-5048 |
 | 8221248003 | Brooklyn Sports & Entertainment | AI Engineer | Brooklyn, NY | Greenhouse | 2026-12-01 | Agent | Submitted | https://bkse.com/careers/job/8221248003?gh_jid=8221248003 |
 | c7a5aa8f-45c0-4b49-aa2e-40f1c903cf7c | Cheiron | Backend Engineer, Applied Agents | Los Altos, CA | Ashby | 2026-12-01 | Agent | Submitted | https://jobs.ashbyhq.com/Cheiron/c7a5aa8f-45c0-4b49-aa2e-40f1c903cf7c |
 | 8400416 | Talkdesk | Applied AI Engineer | United States (Remote) | Greenhouse | 2026-12-01 | Agent | Submitted | https://job-boards.greenhouse.io/talkdesk2/jobs/8400416 |
