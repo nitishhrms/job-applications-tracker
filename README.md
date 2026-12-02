@@ -31,7 +31,7 @@ Maintained by Muse (agent) on each submission, alongside the local checkpoints.
 | R2977 | Fenwick & West LLP | Applications Developer | — | Workday | — | Agent | Rejected 2026-11-25 | Rejection email 2026-11-25; no prior tracker row — added on rejection |
 | 8243216 | CarGurus | Backend Engineer II, Product Engineering | Boston, MA | Phenom (company careers) | 2026-11-26 | Agent | Submitted | https://careers.cargurus.com/us/en/job/8243216/Backend-Engineer-II-Product-Engineering |
 | 5261447007 | Esri | Software Development Engineer II, ArcGIS Enterprise | Redlands, CA | Greenhouse | 2026-11-26 | Agent | Submitted | https://www.esri.com/careers/5261447007 |
-| 7727320003 | Affirm | Software Engineer II, Backend (Test Infra) | Remote, United States | Greenhouse | 2026-11-26 | Agent | Submitted | https://job-boards.greenhouse.io/embed/job_app?for=affirm&token=7727320003 |
+| 7727320003 | Affirm | Software Engineer II, Backend (Test Infra) | Remote, United States | Greenhouse | 2026-11-26 | Agent | Rejected 2026-12-02 | https://job-boards.greenhouse.io/embed/job_app?for=affirm&token=7727320003 |
 | 85a22260-a520-4640-b846-98e179317f10 | Eka Robotics | Machine Learning / Computer Vision Engineer | Boston Area, MA | Ashby | 2026-11-26 | Agent | Submitted | https://jobs.ashbyhq.com/ekarobotics/85a22260-a520-4640-b846-98e179317f10 |
 | 6268434004 | DeepIntent | Applied AI Engineer | New York, NY | Greenhouse | 2026-11-25 | Agent | Submitted | https://job-boards.greenhouse.io/deepintent/jobs/6268434004 |
 | 8031471003 | Orenda, Inc | Machine Learning Engineer | Brooklyn, NY | Greenhouse | 2026-11-25 | Agent | Submitted | https://job-boards.greenhouse.io/orenda/jobs/8031471003 |
@@ -174,7 +174,7 @@ Maintained by Muse (agent) on each submission, alongside the local checkpoints.
 | 6c8acf8b-e1d8-4c02-b2fa-44c0c4494aaa | Clera | Member of Technical Staff | San Francisco, CA | Ashby | 2026-11-01 | Agent | Submitted | https://jobs.ashbyhq.com/clera/6c8acf8b-e1d8-4c02-b2fa-44c0c4494aaa |
 | 7fc644ed-ef12-4e91-b755-710e55bfffc1 | Clera | Applied AI Engineer | San Francisco, CA | Ashby | 2026-11-02 | Agent | Submitted | https://jobs.ashbyhq.com/Clera/7fc644ed-ef12-4e91-b755-710e55bfffc1 |
 
-| ccc46db1 | Wolverine Trading | Software Engineer | Chicago, IL | Wolverine own form (Pinpoint) | 2026-11-01 | Agent | Submitted | https://careers.wolve.com/en/postings/ccc46db1-222a-4254-a731-3dd3225fbbf0 |
+| ccc46db1 | Wolverine Trading | Software Engineer | Chicago, IL | Wolverine own form (Pinpoint) | 2026-11-01 | Agent | Rejected 2026-12-02 | https://careers.wolve.com/en/postings/ccc46db1-222a-4254-a731-3dd3225fbbf0 |
 | 260003GP | Vituity | Software Engineer I | Remote, US | Vituity own form | 2026-11-01 | Agent | Submitted | https://careers.vituity.com/job/CEAMUS260003GPEXTERNALENUS/Software-Engineer-I-Remote-Nationwide |
 | JR2018659 | NVIDIA | Software Engineer, New College Grad 2026 | Santa Clara, CA | Workday | 2026-11-01 | Agent | Submitted | https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Software-Engineer--Hardware-Tools-and-Methodology---New-College-Grad-2026_JR2018659 |
 | 2026-0022330 | U.S. Bank | Software Engineer 2 (Java) | Atlanta, GA | Workday | 2026-10-31 | Agent | Submitted | https://careers.usbank.com/global/en/job/2026-0022330/Software-Engineer-2-Java |
@@ -405,7 +405,7 @@ Maintained by Muse (agent) on each submission, alongside the local checkpoints.
 | d502c09c-b1de-4d3f-97b6-a684525889bc | Mercor | Agentic Product Engineer, Studio Platform | New York, NY | Ashby | 2026-11-16 | Agent | Submitted | https://jobs.ashbyhq.com/mercor/d502c09c-b1de-4d3f-97b6-a684525889bc |
 | 8949716002 | Path Robotics | Machine Learning Engineer, Robotics | Columbus, Ohio or Remote | Greenhouse | 2026-11-18 | Agent | Submitted | https://boards.greenhouse.io/pathrobotics/jobs/8949716002?gh_jid=8949716002 |
 | R-083877 | Rocket Companies | Software Engineer I | Detroit, MI | Eightfold (Rocket Careers) | 2026-11-18 | Agent | Submitted | https://careers.rocket.com/us/en/job/R-083877/Software-Engineer-I |
-| 93215a80-a855-4b86-8e5c-e4ee29d64bdf | Rula | Software Engineer II | Remote, United States | Ashby | 2026-11-19 | Agent | Submitted | https://jobs.ashbyhq.com/rula/93215a80-a855-4b86-8e5c-e4ee29d64bdf |
+| 93215a80-a855-4b86-8e5c-e4ee29d64bdf | Rula | Software Engineer II | Remote, United States | Ashby | 2026-11-19 | Agent | Rejected 2026-12-02 | https://jobs.ashbyhq.com/rula/93215a80-a855-4b86-8e5c-e4ee29d64bdf |
 | 26013824 | American Express | Software Engineer I, Vert.x/Spring/Spring Boot/RESTful microservices (GNST) | United States (location not stated in email) | Oracle Recruiting | 2026-11-18 | Agent | Rejected 2026-11-19 | https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26013824 |
 | 66e1299c-aaa9-4bee-b326-26afbd8b86ea | Reducto | Backend/AI Engineer | San Francisco, CA | Ashby | 2026-11-19 | Agent | Submitted | https://jobs.ashbyhq.com/reducto/66e1299c-aaa9-4bee-b326-26afbd8b86ea |
 | 5d6a3d2d-065b-48ae-942b-fbcfd83d4bdd | GovWell | Software Engineer | New York, NY | Ashby | 2026-11-19 | Agent | Submitted | https://jobs.ashbyhq.com/govwell/5d6a3d2d-065b-48ae-942b-fbcfd83d4bdd |
