@@ -8,6 +8,7 @@ Maintained by Muse (agent) on each submission, alongside the local checkpoints.
 
 | Job ID | Company | Title | Location | Platform | Date applied | Applied by | Status | Posting |
 |---|---|---|---|---|---|---|---|---|
+| 8400416 | Talkdesk | Applied AI Engineer | United States (Remote) | Greenhouse | 2026-12-01 | Agent | Submitted | https://job-boards.greenhouse.io/talkdesk2/jobs/8400416 |
 | aa533a2a-5875-48cf-a44b-ed615b47dc69 | Wayve | Machine Learning Engineer | Sunnyvale, CA | Ashby | 2026-11-30 | Agent | Submitted | https://jobs.ashbyhq.com/wayve/aa533a2a-5875-48cf-a44b-ed615b47dc69 |
 | 5052040007 | SpaceXSI (xAI) | Software Engineer, Kernels/CUDA (C++) | Palo Alto, CA | Greenhouse | 2026-11-30 | Agent | Submitted | https://job-boards.greenhouse.io/xai/jobs/5052040007 |
 | 32a844d2-331b-4300-a7b9-fb247d4a3e01 | Whatnot | Machine Learning Engineer, Applied AI | San Francisco, CA | Ashby | 2026-11-30 | Agent | Submitted | https://jobs.ashbyhq.com/whatnot/32a844d2-331b-4300-a7b9-fb247d4a3e01 |
