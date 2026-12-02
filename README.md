@@ -16,7 +16,7 @@ Maintained by Muse (agent) on each submission, alongside the local checkpoints.
 | 8400416 | Talkdesk | Applied AI Engineer | United States (Remote) | Greenhouse | 2026-12-01 | Agent | Submitted | https://job-boards.greenhouse.io/talkdesk2/jobs/8400416 |
 | aa533a2a-5875-48cf-a44b-ed615b47dc69 | Wayve | Machine Learning Engineer | Sunnyvale, CA | Ashby | 2026-11-30 | Agent | Submitted | https://jobs.ashbyhq.com/wayve/aa533a2a-5875-48cf-a44b-ed615b47dc69 |
 | 5052040007 | SpaceXSI (xAI) | Software Engineer, Kernels/CUDA (C++) | Palo Alto, CA | Greenhouse | 2026-11-30 | Agent | Submitted | https://job-boards.greenhouse.io/xai/jobs/5052040007 |
-| 32a844d2-331b-4300-a7b9-fb247d4a3e01 | Whatnot | Machine Learning Engineer, Applied AI | San Francisco, CA | Ashby | 2026-11-30 | Agent | Submitted | https://jobs.ashbyhq.com/whatnot/32a844d2-331b-4300-a7b9-fb247d4a3e01 |
+| 32a844d2-331b-4300-a7b9-fb247d4a3e01 | Whatnot | Machine Learning Engineer, Applied AI | San Francisco, CA | Ashby | 2026-11-30 | Agent | Rejected | https://jobs.ashbyhq.com/whatnot/32a844d2-331b-4300-a7b9-fb247d4a3e01 |
 | 4533894007 | SpaceXSI (xAI) | Software Engineer, Training/Inference (C++) | Palo Alto, CA | Greenhouse | 2026-11-30 | Agent | Submitted | https://job-boards.greenhouse.io/xai/jobs/4533894007 |
 | b7384773-a966-48ef-a92c-b64b6f70fd90 | Mistral AI | Applied AI Engineer, Prototyping | New York, NY | Ashby | 2026-11-30 | Agent | Submitted | https://jobs.ashbyhq.com/mistral.ai/b7384773-a966-48ef-a92c-b64b6f70fd90 |
 | 8696752002 | PathAI | Machine Learning Engineer II (Applied Research & Model Development) | United States (Remote) | Greenhouse | 2026-11-30 | Agent | Submitted | https://www.pathai.com/career/job-post?gh_jid=8696752002 |
@@ -47,7 +47,7 @@ Maintained by Muse (agent) on each submission, alongside the local checkpoints.
 | 8209363003 | Vestwell | Associate, Software Engineer | New York, NY / Austin, TX / King of Prussia, PA / Scottsdale, AZ | Greenhouse | 2026-11-25 | Agent | Submitted | https://job-boards.greenhouse.io/vestwell/jobs/8209363003 |
 | 8417873 | CarGurus | Software Development Engineer II | Boston, MA | Phenom (company careers) | 2026-11-25 | Agent | Submitted | https://careers.cargurus.com/us/en/job/8417873/Software-Development-Engineer-II |
 | JR26111069 | Manulife | AI Engineer | Boston, MA | Phenom | 2026-11-25 | Agent | Submitted | https://careers.manulife.com/global/en/job/JR26111069 |
-| R-00070 | Upstart | Software Engineer II, Developer Platform | Remote US | Upstart careers (own form) | 2026-11-25 | Agent | Submitted | https://careers.upstart.com/jobs/software-engineer-ii-developer-platform |
+| R-00070 | Upstart | Software Engineer II, Developer Platform | Remote US | Upstart careers (own form) | 2026-11-25 | Agent | Rejected | https://careers.upstart.com/jobs/software-engineer-ii-developer-platform |
 | 4110cccf7189 | Cyber Advisors | AI & Innovation Engineer | Remote US | Breezy HR | 2026-11-25 | Agent | Submitted | https://cyber-advisors.breezy.hr/p/4110cccf7189-ai-innovation-engineer |
 | bdc9f0e0-5fff-4689-b047-fb7c43fa0510 | Act (ActAI Inc.) | ML Engineer, Ranking & Retrieval | United States (Remote) | Ashby | 2026-11-25 | Agent | Submitted | https://jobs.ashbyhq.com/actcareers/bdc9f0e0-5fff-4689-b047-fb7c43fa0510 |
 | 8957982002 | Artefact | AI Applied Engineer – AI Engineer | New York, NY | Greenhouse | 2026-11-25 | Agent | Submitted | https://job-boards.greenhouse.io/artefactnoram/jobs/8957982002 |
@@ -83,7 +83,7 @@ Maintained by Muse (agent) on each submission, alongside the local checkpoints.
 | d10d72c9-34ce-43dc-9e75-24a4b1941fcf | Astera | Software Engineer, Biomolecular Structure Software | Emeryville, CA | Ashby | 2026-11-13 | Agent | Submitted | — |
 | eb3c7369-7c47-4654-a151-8434430f0f38 | Clera | Product Engineer | San Francisco, CA | Ashby | 2026-11-13 | Agent | Submitted | https://jobs.ashbyhq.com/clera/eb3c7369-7c47-4654-a151-8434430f0f38 |
 | 0be09ea9-5068-496c-95a1-75a7c2b00f21 | Clera | Member of Technical Staff (MTS) | New York, NY | Ashby | 2026-11-13 | Agent | Submitted | https://jobs.ashbyhq.com/clera/0be09ea9-5068-496c-95a1-75a7c2b00f21 |
-| 8386065 | Airbnb | Software Engineer, Web | US | Greenhouse | 2026-11-13 | Agent | Submitted | — |
+| 8386065 | Airbnb | Software Engineer, Profile & Community, Web | US | Greenhouse | 2026-11-13 | Agent | Rejected | — |
 | 277e3b4a-2e6b-4638-94b5-d65986f1bb14 | Superhuman | Software Engineer, Full-Stack Growth Platform | San Francisco, CA | Ashby | 2026-11-13 | Agent | Submitted | https://superhuman.com/company/careers/jobs?ashby_jid=277e3b4a-2e6b-4638-94b5-d65986f1bb14 |
 | 8385978 | Cambridge Mobile Telematics (CMT) | Software Engineer I, Cloud | Cambridge, MA | Greenhouse | 2026-11-13 | Agent | Submitted | — |
 | 10567489 | Amazon | Software Development Engineer, ROBOTICS, Early Career - 2027 | Austin, TX | Amazon Jobs | 2026-11-13 | Self | Submitted (user-directed; 48-hour freshness rule overridden for this role only) | https://www.amazon.jobs/en/jobs/10567489/software-development-engineer-robotics-early-career-2027 |
@@ -376,10 +376,10 @@ Maintained by Muse (agent) on each submission, alongside the local checkpoints.
 | 8196112003 | Affirm | Software Engineer II, Backend | Remote, United States | Greenhouse | 2026-11-06 | Agent | Submitted | https://job-boards.greenhouse.io/affirm/jobs/8196112003 |
 | 8003016003 | Affirm | Software Engineer II, Backend (Decisions Orchestration) | Remote, United States | Greenhouse | 2026-11-08 | Agent | Submitted | https://job-boards.greenhouse.io/affirm/jobs/8003016003 |
 | R252 | Modular (Qualcomm) | AI Framework Engineer | Los Altos, CA | Company form (Gem) | 2026-11-08 | Agent | Submitted (rejected 2026-11-09) | https://www.modular.com/company/career-post?am9icG9zdDpWmIXCD7w2C-4PmHPfG7A2 |
-| 8ff8145e-8040-4a7a-a90c-cc1fdc36deb1 | Ande | Software Engineer, AI (Early Career) | New York, NY | Ashby | 2026-11-08 | Agent | Submitted | https://jobs.ashbyhq.com/ande/8ff8145e-8040-4a7a-a90c-cc1fdc36deb1 |
+| 8ff8145e-8040-4a7a-a90c-cc1fdc36deb1 | Ande | Software Engineer, AI (Early Career) | New York, NY | Ashby | 2026-11-08 | Agent | Rejected | https://jobs.ashbyhq.com/ande/8ff8145e-8040-4a7a-a90c-cc1fdc36deb1 |
 | efa58c03-377d-4f72-92e0-f94b1e19a4d2 | Strala | Forward Deployed Engineer | San Francisco, CA | Ashby | 2026-11-08 | Agent | Submitted | https://jobs.ashbyhq.com/strala-ai/efa58c03-377d-4f72-92e0-f94b1e19a4d2 |
 | 6fc25168-bc4c-47a0-8601-583dfaf7fcbd | OpenAI | Applied AI Engineer, Enterprise - Healthcare Life Sciences (HLS) | San Francisco, CA / New York, NY | Ashby | 2026-11-06 | Agent | Submitted | https://jobs.ashbyhq.com/openai/6fc25168-bc4c-47a0-8601-583dfaf7fcbd |
-| 8197230003 | Abnormal Security | Software Engineer II, Attack Detection | Remote, United States | Greenhouse | 2026-11-06 | Agent | Submitted | https://abnormal.ai/careers/jobs/8197230003?gh_jid=8197230003 |
+| 8197230003 | Abnormal Security | Software Engineer II, Attack Detection | Remote, United States | Greenhouse | 2026-11-06 | Agent | Rejected | https://abnormal.ai/careers/jobs/8197230003?gh_jid=8197230003 |
 | R00152672 | AbbVie | Associate Software Engineer I | North Chicago, IL | SmartRecruiters | 2026-11-06 | Agent | Rejected 2026-11-14 | https://careers.abbvie.com/en/job/associate-software-engineer-i-in-north-chicago-il-jid-35564 |
 | ffba9bbf-2576-4f3a-b883-c1ef083811da | Blossom Health | Software Engineer | New York, NY | Ashby | 2026-11-06 | Agent | Submitted | https://jobs.ashbyhq.com/Blossom-Health/ffba9bbf-2576-4f3a-b883-c1ef083811da |
 | 8046374003 | Engine | Software Engineer - GTM Engineering | Remote, US | Greenhouse | 2026-11-06 | Agent | Submitted | https://job-boards.greenhouse.io/engine/jobs/8046374003 |
