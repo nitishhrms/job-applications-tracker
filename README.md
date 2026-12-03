@@ -8,6 +8,7 @@ Maintained by Muse (agent) on each submission, alongside the local checkpoints.
 
 | Job ID | Company | Title | Location | Platform | Date applied | Applied by | Status | Posting |
 |---|---|---|---|---|---|---|---|---|
+| 17338911-9313-4146-90f5-abd9fa5a17b0 | Notion | Software Engineer, Trust & Safety | San Francisco, CA / New York, NY | Ashby | 2026-12-03 | Agent | Submitted | https://jobs.ashbyhq.com/notion/17338911-9313-4146-90f5-abd9fa5a17b0 |
 | 6270410004 | Carrot Fertility | Software Engineer | United States | Greenhouse | 2026-12-02 | Agent | Submitted | https://job-boards.greenhouse.io/carrotfertility/jobs/6270410004 |
 | 138293601820910278 | Google | Security Software Engineer, Emerging On-prem AI infrastructure | Reston, VA | Google Careers | 2026-12-02 | Agent | Submitted | https://www.google.com/about/careers/applications/jobs/results/138293601820910278-security-software-engineer-emerging-onprem-ai-infrastructure |
 | jid-5048 | Wabtec | Embedded Software Engineer II | Germantown, MD | SmartRecruiters | 2026-12-02 | Agent | Submitted | https://careers.wabtec.com/job/embedded-software-engineer-ii-in-germantown-md-united-states-jid-5048 |
