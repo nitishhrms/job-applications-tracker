@@ -25,7 +25,7 @@ Maintained by Muse (agent) on each submission, alongside the local checkpoints.
 | — | LangChain | Commercial Deployed Engineer | Bay Area, CA | Ashby | 2026-11-26 | Manual (receipt) | Submitted | https://jobs.ashbyhq.com/langchain |
 | — | Pura | Software Engineer (Junior / Mid-Level) | Remote, US | JazzHR | 2026-11-26 | Manual (receipt) | Submitted | https://pura.applytojob.com/apply/SR5aHx6pwl/Software-Engineer-Junior-MidLevel |
 | 4495050069 | Corus Consulting (an Alten Company) | Agentic AI Engineer – Banking Industry | New York, NY (Hybrid) | LinkedIn | 2026-11-26 | Manual (receipt) | Submitted | https://www.linkedin.com/jobs/view/4495050069/ |
-| — | Genius AI | Software Engineer | — | Ashby | 2026-11-26 | Manual (receipt) | Submitted | https://jobs.ashbyhq.com/genius-ai |
+| — | Genius AI | Software Engineer | — | Ashby | 2026-11-26 | Manual (receipt) | Rejected 2026-12-03 | https://jobs.ashbyhq.com/genius-ai |
 | 8695202002 | Torc Robotics | Machine Learning Engineer, II - 3D Perception | United States (Remote) | Greenhouse | 2026-11-26 | Agent | Submitted | https://job-boards.greenhouse.io/torcrobotics/jobs/8695202002 |
 | — | Domino Data Lab | Software Engineer, New Grad | — | — | — | Agent | Rejected 2026-11-25 | Rejection email 2026-11-25 (2027 full-time class full / role closed); no prior tracker row — added on rejection |
 | R2977 | Fenwick & West LLP | Applications Developer | — | Workday | — | Agent | Rejected 2026-11-25 | Rejection email 2026-11-25; no prior tracker row — added on rejection |
