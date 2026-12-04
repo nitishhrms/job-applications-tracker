@@ -8,6 +8,7 @@ Maintained by Muse (agent) on each submission, alongside the local checkpoints.
 
 | Job ID | Company | Title | Location | Platform | Date applied | Applied by | Status | Posting |
 |---|---|---|---|---|---|---|---|---|
+| R00154754 | AbbVie | Associate Full-Stack Software Engineer II | Mettawa, IL | SmartRecruiters | 2026-12-03 | Agent | Submitted | https://careers.abbvie.com/en/job/associate-full-stack-software-engineer-ii-in-mettawa-il-jid-36648 |
 | 17338911-9313-4146-90f5-abd9fa5a17b0 | Notion | Software Engineer, Trust & Safety | San Francisco, CA / New York, NY | Ashby | 2026-12-03 | Agent | Submitted | https://jobs.ashbyhq.com/notion/17338911-9313-4146-90f5-abd9fa5a17b0 |
 | 6270410004 | Carrot Fertility | Software Engineer | United States | Greenhouse | 2026-12-02 | Agent | Submitted | https://job-boards.greenhouse.io/carrotfertility/jobs/6270410004 |
 | 138293601820910278 | Google | Security Software Engineer, Emerging On-prem AI infrastructure | Reston, VA | Google Careers | 2026-12-02 | Agent | Submitted | https://www.google.com/about/careers/applications/jobs/results/138293601820910278-security-software-engineer-emerging-onprem-ai-infrastructure |
