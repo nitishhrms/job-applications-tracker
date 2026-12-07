@@ -8,6 +8,7 @@ Maintained by Muse (agent) on each submission, alongside the local checkpoints.
 
 | Job ID | Company | Title | Location | Platform | Date applied | Applied by | Status | Posting |
 |---|---|---|---|---|---|---|---|---|
+| REQ21759 | Snowflake | Software Engineer - Cortex Tools | Menlo Park, CA | Ashby | 2026-12-07 | Agent | Submitted | https://jobs.ashbyhq.com/snowflake/c777f6ca-09f5-477c-80d9-39d5e677de83 |
 | 10a2487a-1594-4400-8404-9ad2e96eb253 | Outmarket AI | Software Engineer | Remote US | Ashby | 2026-12-05 | Agent | Submitted | https://jobs.ashbyhq.com/outmarket/10a2487a-1594-4400-8404-9ad2e96eb253 |
 | 8448683 | DoorDash | Software Engineer, Compute | San Francisco, CA; Seattle, WA | Greenhouse | 2026-12-05 | Agent | Submitted | https://job-boards.greenhouse.io/doordashusa/jobs/8448683 |
 | 8289b496-1779-4599-b100-df0e447e08a8 | Lean TECHniques | Java Engineer II | United States (Remote) | Ashby | 2026-12-04 | Agent | Submitted | https://jobs.ashbyhq.com/leantechniques/8289b496-1779-4599-b100-df0e447e08a8 |
