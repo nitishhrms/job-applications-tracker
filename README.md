@@ -11,14 +11,14 @@ Maintained by Muse (agent) on each submission, alongside the local checkpoints.
 | REQ21759 | Snowflake | Software Engineer - Cortex Tools | Menlo Park, CA | Ashby | 2026-12-07 | Agent | Submitted | https://jobs.ashbyhq.com/snowflake/c777f6ca-09f5-477c-80d9-39d5e677de83 |
 | 10a2487a-1594-4400-8404-9ad2e96eb253 | Outmarket AI | Software Engineer | Remote US | Ashby | 2026-12-05 | Agent | Submitted | https://jobs.ashbyhq.com/outmarket/10a2487a-1594-4400-8404-9ad2e96eb253 |
 | 8448683 | DoorDash | Software Engineer, Compute | San Francisco, CA; Seattle, WA | Greenhouse | 2026-12-05 | Agent | Submitted | https://job-boards.greenhouse.io/doordashusa/jobs/8448683 |
-| 8289b496-1779-4599-b100-df0e447e08a8 | Lean TECHniques | Java Engineer II | United States (Remote) | Ashby | 2026-12-04 | Agent | Submitted | https://jobs.ashbyhq.com/leantechniques/8289b496-1779-4599-b100-df0e447e08a8 |
+| 8289b496-1779-4599-b100-df0e447e08a8 | Lean TECHniques | Java Engineer II | United States (Remote) | Ashby | 2026-12-04 | Agent | Rejected 2026-12-07 | https://jobs.ashbyhq.com/leantechniques/8289b496-1779-4599-b100-df0e447e08a8 |
 | R00154754 | AbbVie | Associate Full-Stack Software Engineer II | Mettawa, IL | SmartRecruiters | 2026-12-03 | Agent | Submitted | https://careers.abbvie.com/en/job/associate-full-stack-software-engineer-ii-in-mettawa-il-jid-36648 |
 | 17338911-9313-4146-90f5-abd9fa5a17b0 | Notion | Software Engineer, Trust & Safety | San Francisco, CA / New York, NY | Ashby | 2026-12-03 | Agent | Submitted | https://jobs.ashbyhq.com/notion/17338911-9313-4146-90f5-abd9fa5a17b0 |
 | 6270410004 | Carrot Fertility | Software Engineer | United States | Greenhouse | 2026-12-02 | Agent | Rejected 2026-12-05 | https://job-boards.greenhouse.io/carrotfertility/jobs/6270410004 |
 | 138293601820910278 | Google | Security Software Engineer, Emerging On-prem AI infrastructure | Reston, VA | Google Careers | 2026-12-02 | Agent | Submitted | https://www.google.com/about/careers/applications/jobs/results/138293601820910278-security-software-engineer-emerging-onprem-ai-infrastructure |
 | jid-5048 | Wabtec | Embedded Software Engineer II | Germantown, MD | SmartRecruiters | 2026-12-02 | Agent | Rejected | https://careers.wabtec.com/job/embedded-software-engineer-ii-in-germantown-md-united-states-jid-5048 |
 | 8221248003 | Brooklyn Sports & Entertainment | AI Engineer | Brooklyn, NY | Greenhouse | 2026-12-01 | Agent | Submitted | https://bkse.com/careers/job/8221248003?gh_jid=8221248003 |
-| c7a5aa8f-45c0-4b49-aa2e-40f1c903cf7c | Cheiron | Backend Engineer, Applied Agents | Los Altos, CA | Ashby | 2026-12-01 | Agent | Submitted | https://jobs.ashbyhq.com/Cheiron/c7a5aa8f-45c0-4b49-aa2e-40f1c903cf7c |
+| c7a5aa8f-45c0-4b49-aa2e-40f1c903cf7c | Cheiron | Backend Engineer, Applied Agents | Los Altos, CA | Ashby | 2026-12-01 | Agent | Rejected 2026-12-06 | https://jobs.ashbyhq.com/Cheiron/c7a5aa8f-45c0-4b49-aa2e-40f1c903cf7c |
 | 8400416 | Talkdesk | Applied AI Engineer | United States (Remote) | Greenhouse | 2026-12-01 | Agent | Submitted | https://job-boards.greenhouse.io/talkdesk2/jobs/8400416 |
 | aa533a2a-5875-48cf-a44b-ed615b47dc69 | Wayve | Machine Learning Engineer | Sunnyvale, CA | Ashby | 2026-11-30 | Agent | Submitted | https://jobs.ashbyhq.com/wayve/aa533a2a-5875-48cf-a44b-ed615b47dc69 |
 | 5052040007 | SpaceXSI (xAI) | Software Engineer, Kernels/CUDA (C++) | Palo Alto, CA | Greenhouse | 2026-11-30 | Agent | Submitted | https://job-boards.greenhouse.io/xai/jobs/5052040007 |
@@ -127,7 +127,7 @@ Maintained by Muse (agent) on each submission, alongside the local checkpoints.
 | 8016866003 | Affirm | Software Engineer II, Fullstack (Ads Platform) | Remote US | Greenhouse | 2026-10-31 | Agent | Rejected 2026-11-23 | https://job-boards.greenhouse.io/affirm/jobs/8016866003 |
 | 8181183003 | Affirm | Software Engineer I, Backend (Continuous Delivery) | Remote — US | Greenhouse | 2026-11-12 | Agent | Submitted | https://job-boards.greenhouse.io/affirm/jobs/8181183003 |
 | 8384242 | Skyryse | Junior Software Engineer | El Segundo, CA | Greenhouse | 2026-11-12 | Agent | Submitted | https://job-boards.greenhouse.io/skyryse/jobs/8384242 |
-| e36468fe-2e54-4269-ad7e-c772fa9fa3a0 | Gecko Robotics | Full Stack Software Engineer | Robotics | Pittsburgh, PA | Ashby | 2026-11-12 | Agent | Submitted | https://jobs.ashbyhq.com/gecko-robotics/e36468fe-2e54-4269-ad7e-c772fa9fa3a0 |
+| e36468fe-2e54-4269-ad7e-c772fa9fa3a0 | Gecko Robotics | Full Stack Software Engineer | Robotics | Pittsburgh, PA | Ashby | 2026-11-12 | Agent | Rejected 2026-12-07 | https://jobs.ashbyhq.com/gecko-robotics/e36468fe-2e54-4269-ad7e-c772fa9fa3a0 |
 | JR5951 | Etsy | Software Engineer II, Observability | Brooklyn, NY | Workday | 2026-10-30 | Agent | Rejected 2026-11-19 | https://etsy.wd5.myworkdayjobs.com/Etsy_Careers/job/Brooklyn-New-York/Software-Engineer-II--Observability_JR5951-1/apply |
 | — | Nori Robotics | Software Engineer | — | YC | 2026-10-19 | Self | Submitted | — |
 | — | Marathon TS | Software Engineer | — | — | 2026-10-19 | Self | Submitted | — |
@@ -166,7 +166,7 @@ Maintained by Muse (agent) on each submission, alongside the local checkpoints.
 
 | 5516dd68-5507-421a-8b10-4f45bc9b7bd5 | Bedrock Robotics | Machine Learning Engineer: Perception Analytics | San Francisco, CA | Ashby | 2026-10-31 | Agent | Submitted | https://jobs.ashbyhq.com/bedrock-robotics/5516dd68-5507-421a-8b10-4f45bc9b7bd5 |
 
-| R-082958 | Rocket | Software Engineer II - Python AI Engineer | Detroit, MI | Company form (Rocket / Workday) | 2026-10-31 | Agent | Submitted | https://careers.rocket.com/us/en/job/R-082958/Software-Engineer-II-Python-AI-Engineer |
+| R-082958 | Rocket | Software Engineer II - Python AI Engineer | Detroit, MI | Company form (Rocket / Workday) | 2026-10-31 | Agent | Rejected 2026-12-07 | https://careers.rocket.com/us/en/job/R-082958/Software-Engineer-II-Python-AI-Engineer |
 
 | b0996df6-6b6e-42be-a4f9-0084536068f5 | Harvey | Software Engineer, New Grad (2027) | San Francisco, CA | Ashby | 2026-10-31 | Agent | Submitted | https://jobs.ashbyhq.com/harvey/b0996df6-6b6e-42be-a4f9-0084536068f5 |
 | 8922481002 | Chime | Software Engineer, Membership Experience | San Francisco, CA | Greenhouse | 2026-10-31 | Agent | Submitted | https://job-boards.greenhouse.io/chime/jobs/8922481002 |
