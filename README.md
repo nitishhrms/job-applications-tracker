@@ -8,6 +8,7 @@ Maintained by Muse (agent) on each submission, alongside the local checkpoints.
 
 | Job ID | Company | Title | Location | Platform | Date applied | Applied by | Status | Posting |
 |---|---|---|---|---|---|---|---|---|
+| 6dfbf2fb-1154-445b-8fde-258f513be83a | Persona AI | Engineer I, SW Infrastructure | Houston, TX | Ashby | 2026-12-08 | Agent | Submitted | https://jobs.ashbyhq.com/persona.ai/6dfbf2fb-1154-445b-8fde-258f513be83a |
 | REQ21759 | Snowflake | Software Engineer - Cortex Tools | Menlo Park, CA | Ashby | 2026-12-07 | Agent | Submitted | https://jobs.ashbyhq.com/snowflake/c777f6ca-09f5-477c-80d9-39d5e677de83 |
 | 10a2487a-1594-4400-8404-9ad2e96eb253 | Outmarket AI | Software Engineer | Remote US | Ashby | 2026-12-05 | Agent | Submitted | https://jobs.ashbyhq.com/outmarket/10a2487a-1594-4400-8404-9ad2e96eb253 |
 | 8448683 | DoorDash | Software Engineer, Compute | San Francisco, CA; Seattle, WA | Greenhouse | 2026-12-05 | Agent | Submitted | https://job-boards.greenhouse.io/doordashusa/jobs/8448683 |
