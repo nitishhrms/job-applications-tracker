@@ -51,7 +51,7 @@ Maintained by Muse (agent) on each submission, alongside the local checkpoints.
 | 8217232003 | LaunchDarkly | GTM AI Engineer | United States (Remote) | Greenhouse | 2026-11-25 | Agent | Rejected 2026-11-27 | https://job-boards.greenhouse.io/launchdarkly/jobs/8217232003 |
 | 2026090611401041 | Meta | Software Engineer | Bellevue, WA | Meta Careers (company) | 2026-11-25 | Agent | Submitted | https://www.metacareers.com/profile/job_details/2026090611401041/ |
 | 8962912002 | XPENG Motors | Software Engineer - Computing Platform (New Graduate) | Santa Clara, CA | Greenhouse | 2026-11-25 | Agent | Submitted | https://job-boards.greenhouse.io/xpengmotors/jobs/8962912002 |
-| R00154217 | AbbVie | Associate AI Applications Engineer II | North Chicago, IL | SmartRecruiters | 2026-11-25 | Agent | Submitted | https://careers.abbvie.com/en/job/associate-ai-applications-engineer-ii-in-north-chicago-il-jid-36358 |
+| R00154217 | AbbVie | Associate AI Applications Engineer II | North Chicago, IL | SmartRecruiters | 2026-11-25 | Agent | Rejected 2026-12-09 | https://careers.abbvie.com/en/job/associate-ai-applications-engineer-ii-in-north-chicago-il-jid-36358 |
 | 8209319003 | Vestwell | Software Engineer | New York, NY / Austin, TX / King of Prussia, PA / Scottsdale, AZ | Greenhouse | 2026-11-25 | Agent | Submitted | https://job-boards.greenhouse.io/vestwell/jobs/8209319003 |
 | 8209363003 | Vestwell | Associate, Software Engineer | New York, NY / Austin, TX / King of Prussia, PA / Scottsdale, AZ | Greenhouse | 2026-11-25 | Agent | Submitted | https://job-boards.greenhouse.io/vestwell/jobs/8209363003 |
 | 8417873 | CarGurus | Software Development Engineer II | Boston, MA | Phenom (company careers) | 2026-11-25 | Agent | Submitted | https://careers.cargurus.com/us/en/job/8417873/Software-Development-Engineer-II |
@@ -59,7 +59,7 @@ Maintained by Muse (agent) on each submission, alongside the local checkpoints.
 | R-00070 | Upstart | Software Engineer II, Developer Platform | Remote US | Upstart careers (own form) | 2026-11-25 | Agent | Rejected | https://careers.upstart.com/jobs/software-engineer-ii-developer-platform |
 | 4110cccf7189 | Cyber Advisors | AI & Innovation Engineer | Remote US | Breezy HR | 2026-11-25 | Agent | Submitted | https://cyber-advisors.breezy.hr/p/4110cccf7189-ai-innovation-engineer |
 | bdc9f0e0-5fff-4689-b047-fb7c43fa0510 | Act (ActAI Inc.) | ML Engineer, Ranking & Retrieval | United States (Remote) | Ashby | 2026-11-25 | Agent | Submitted | https://jobs.ashbyhq.com/actcareers/bdc9f0e0-5fff-4689-b047-fb7c43fa0510 |
-| 8957982002 | Artefact | AI Applied Engineer – AI Engineer | New York, NY | Greenhouse | 2026-11-25 | Agent | Submitted | https://job-boards.greenhouse.io/artefactnoram/jobs/8957982002 |
+| 8957982002 | Artefact | AI Applied Engineer – AI Engineer | New York, NY | Greenhouse | 2026-11-25 | Agent | Rejected 2026-12-09 | https://job-boards.greenhouse.io/artefactnoram/jobs/8957982002 |
 | 8274152 | Airbnb | Software Engineer, Payments | United States (Remote) | Greenhouse | 2026-11-24 | Agent | Submitted | https://careers.airbnb.com/positions/8274152/ |
 | 8d738861-760e-4a11-8545-49aefbe8cf3e | Trail | Member of Technical Staff | Palo Alto, CA | Ashby | 2026-11-23 | Agent | Submitted | https://jobs.ashbyhq.com/trailhq/8d738861-760e-4a11-8545-49aefbe8cf3e |
 | a973f788-8bd2-44e0-bfb7-c7775ed89c51 | Titan | Member of Technical Staff, Platform | New York, NY / San Francisco, CA | Ashby | 2026-11-23 | Agent | Submitted | https://jobs.ashbyhq.com/titan-msp/a973f788-8bd2-44e0-bfb7-c7775ed89c51 |
