@@ -8,6 +8,7 @@ Maintained by Muse (agent) on each submission, alongside the local checkpoints.
 
 | Job ID | Company | Title | Location | Platform | Date applied | Applied by | Status | Posting |
 |---|---|---|---|---|---|---|---|---|
+| 9a76592e-9e71-40b2-bf8c-54144a07df6b | Topline Pro | Software Engineer (Associate) | Boston, MA | Ashby | 2026-12-10 | Agent | Submitted | https://jobs.ashbyhq.com/topline-pro/9a76592e-9e71-40b2-bf8c-54144a07df6b |
 | 4665759005 | Coalition, Inc. | Software Engineer - Auth / Accounts | United States (Remote) | Greenhouse | 2026-12-09 | Agent | Submitted | https://www.coalitioninc.com/job-posting/4665759005 |
 | ee6a2445-6a20-49c5-bf26-15395707fc72 | Persona AI | Engineer I, Robot Software | Houston, TX | Ashby | 2026-12-08 | Agent | Submitted | https://jobs.ashbyhq.com/persona.ai/ee6a2445-6a20-49c5-bf26-15395707fc72 |
 | 6dfbf2fb-1154-445b-8fde-258f513be83a | Persona AI | Engineer I, SW Infrastructure | Houston, TX | Ashby | 2026-12-08 | Agent | Submitted | https://jobs.ashbyhq.com/persona.ai/6dfbf2fb-1154-445b-8fde-258f513be83a |
