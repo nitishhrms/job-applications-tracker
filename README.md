@@ -340,7 +340,7 @@ Maintained by Muse (agent) on each submission, alongside the local checkpoints.
 | 927c74a5 | Chalk | Software Engineer - New Grad | New York, NY | Ashby | 2026-11-03 | Agent | Submitted | https://jobs.ashbyhq.com/chalk/927c74a5-1b40-490d-b3be-a29baec4db6f |
 | 8331827 | DRW | AI Enablement Engineer | New York, NY | Greenhouse | 2026-11-03 | Agent | Submitted | https://job-boards.greenhouse.io/drweng/jobs/8331827 |
 | 6242246004 | Vercel | Software Engineer, Agent Auth | San Francisco, CA | Company careers (ATS) | 2026-11-03 | Agent | Submitted | https://vercel.com/careers/software-engineer-agent-auth-6242246004 |
-| R0121452 | Truist | Software Engineer | Charlotte, NC / Atlanta, GA | Workday (Truist careers) | 2026-11-03 | Agent | Submitted | https://careers.truist.com/us/en/job/R0121452/Software-Engineer |
+| R0121452 | Truist | Software Engineer | Charlotte, NC / Atlanta, GA | Workday (Truist careers) | 2026-11-03 | Agent | Rejected 2026-12-10 | https://careers.truist.com/us/en/job/R0121452/Software-Engineer |
 | JR2028824 | NVIDIA | GPU System and Scheduling Architect - New College Grad 2026 | Santa Clara, CA | Workday | 2026-11-03 | Agent | Submitted | https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/GPU-System-and-Scheduling-Architect---New-College-Grad-2026_JR2028824 |
 | full-stack-engineer-music | Spotify | Full Stack Engineer - Music | New York, NY | Company careers (Life at Spotify) | 2026-11-03 | Agent | Submitted | https://www.lifeatspotify.com/jobs/full-stack-engineer-music |
 | JR-0098427 | Dematic | Software Engineer | Wauwatosa, WI | Workday (KION Group) | 2026-11-03 | Agent | Submitted | https://kiongroup.wd3.myworkdayjobs.com/en-US/KION_SCS/details/Software-Engineer_JR-0098427 |
