@@ -8,6 +8,7 @@ Maintained by Muse (agent) on each submission, alongside the local checkpoints.
 
 | Job ID | Company | Title | Location | Platform | Date applied | Applied by | Status | Posting |
 |---|---|---|---|---|---|---|---|---|
+| 2e8b0930-3890-444d-8bce-ff30228f9565 | Gauntlet Networks | Software Engineer – Early Career | Remote in USA / San Francisco, CA | Lever | 2026-12-17 | Agent | Submitted | https://jobs.lever.co/gauntlet/2e8b0930-3890-444d-8bce-ff30228f9565 |
 | 686352f4-4218-407e-b373-38a67d2f4cac | Larridin | AI Native Software Engineer | South San Francisco, CA | Ashby | 2026-12-16 | Agent | Submitted | https://jobs.ashbyhq.com/larridin/686352f4-4218-407e-b373-38a67d2f4cac |
 | 10e009bb-1c27-4e01-8221-a706fc065e58 | Amplitude | Software Engineer II, Session Replay - Product Engineering | San Francisco, CA | Ashby | 2026-12-14 | Agent | Submitted | https://jobs.ashbyhq.com/amplitude/10e009bb-1c27-4e01-8221-a706fc065e58 |
 | 9a76592e-9e71-40b2-bf8c-54144a07df6b | Topline Pro | Software Engineer (Associate) | Boston, MA | Ashby | 2026-12-10 | Agent | Submitted | https://jobs.ashbyhq.com/topline-pro/9a76592e-9e71-40b2-bf8c-54144a07df6b |
