@@ -8,6 +8,7 @@ Maintained by Muse (agent) on each submission, alongside the local checkpoints.
 
 | Job ID | Company | Title | Location | Platform | Date applied | Applied by | Status | Posting |
 |---|---|---|---|---|---|---|---|---|
+| 61cdc853-2b8f-4d15-83fe-6f6cdc3c9256 | Neural Earth | AI/ML Engineer II | United States (Remote) | Ashby | 2026-12-19 | Agent | Submitted | https://jobs.ashbyhq.com/neural-earth/61cdc853-2b8f-4d15-83fe-6f6cdc3c9256 |
 | de6b724a-38f4-42cb-aeef-6ebe9c03f5cc | Hedge (Hedge Specialty) | Software Engineer, New Grad | San Francisco, CA | Ashby | 2026-12-19 | Agent | Submitted | https://jobs.ashbyhq.com/hedge/de6b724a-38f4-42cb-aeef-6ebe9c03f5cc |
 | 09a94738-a6cc-443a-82c3-b878d0e1d198 | Multiply Labs | Software Engineer, Planning | San Francisco, CA | Lever | 2026-12-17 | Agent | Submitted | https://jobs.lever.co/multiplylabs/09a94738-a6cc-443a-82c3-b878d0e1d198 |
 | 2e8b0930-3890-444d-8bce-ff30228f9565 | Gauntlet Networks | Software Engineer – Early Career | Remote in USA / San Francisco, CA | Lever | 2026-12-17 | Agent | Submitted | https://jobs.lever.co/gauntlet/2e8b0930-3890-444d-8bce-ff30228f9565 |
